@@ -4,10 +4,10 @@ on:
     branches: ["main"]
   workflow_dispatch:
 permissions:
-  contents: read
-  pages: write
+   contents: read
+   pages: write
   id-token: write
-concurency:
+  concurency:
   group: "pages"
   cancel-in-progress: false 
 jobs:
