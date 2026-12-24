@@ -8,8 +8,10 @@ permissions:
   pages: write
   id-token: write
 concurency:
-  group: "pages"cancel-in-progress: false
- jobs:
+  group: "pages"
+  cancel-in-progress: 
+  false 
+jobs:
     build:
     runs-on: ubuntu-latest
     steps:
