@@ -1,4 +1,4 @@
-import React
+import from React
 import ReactDOM from 'react-dom/client'
 import App from './App.tsx'
 
